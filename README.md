@@ -18,7 +18,7 @@ limits of the calculation are.
 
 | Example | What it is about |
 | --- | --- |
-| [Insider purchases: hold for one day](insider-one-day/insider-one-day.ipynb) | Officers and directors must report their share purchases to the SEC on Form 4. What happens if you buy after each such public filing and sell on the next day? Backtest July 2020 to August 2026 with a portfolio of 10 or 7 slots, built on [algoum insider transactions](https://algoum.de/docs/reference#listInsiderTransactions). |
+| [Insider purchases: hold for one day](insider-one-day/insider-one-day.ipynb) | Officers and directors must report their share purchases to the SEC on Form 4. What happens if you buy one minute after each such public filing and sell at the next day's close, with a market order or a limit order? Backtest July 2020 to August 2026 with 5 slots, built on [algoum insider transactions](https://algoum.de/docs/reference#listInsiderTransactions). The calculation behind the article [Can You Still Profit From Insider Buys Filed With the SEC?](https://medium.com/@service_67849/can-you-still-profit-from-insider-buys-filed-with-the-sec-c85895ceec18). |
 
 ## Viewing the notebooks
 
